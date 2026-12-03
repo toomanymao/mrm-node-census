@@ -1,1 +1,1 @@
-{"total": 5828, "knots": 639, "updated": "2026-12-02T19:09:07Z", "method": "mrm-census v2.1 - clearnet + Tor reachable (addrv2 crawl, warm onion cache)", "clearnet": {"total": 5801, "knots": 634}, "tor": {"total": 27, "knots": 5}}
+{"total": 5860, "knots": 637, "updated": "2026-12-03T01:31:04Z", "method": "mrm-census v2.1 - clearnet + Tor reachable (addrv2 crawl, warm onion cache)", "clearnet": {"total": 5839, "knots": 633}, "tor": {"total": 21, "knots": 4}}
